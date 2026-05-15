@@ -7,22 +7,35 @@ box-sizing: border-box;
 }
 
 body{
-    background: #d05c14;
+    /* 1. Imagen de fondo */
+    background-image: url('img/quiz.jpg'); 
+    background-size: cover;
+    background-position: center 40%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    /* 2. Centrado */
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 100 vh;
+
+    /* 3. Tamaño */
+    min-height: 100vh;
+    margin: 0;
     padding: 1rem;
     font-family: sans-serif;
 }
 
 .container{
-    background-color: white;
-    border-radius: 1rem;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
-    max-width: 800px;
+    background-color: rgb(255, 255, 255, 0.9);
+    color: #333;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 1);
+    padding: 2rem;
+    /* max-width: 800px;
     overflow: hidden;
     position: relative;
+    z-index: 10; */
 }
 
 /* PANTALLAS / SCREENS  */
@@ -45,9 +58,10 @@ body{
 }
 
  #start-screen p{
-    color:#a49f9f;
+    color:#af330a;
     margin-bottom: 10%;
-    font-size: 1.5rem;   
+    font-size: 1.5rem;  
+     
 }
 
 
@@ -56,7 +70,7 @@ body{
 }
 
 #question-text{
-    color: #333;
+    color: #666664;
     font-size: 3.5rem;
     margin-bottom: 1rem;
     line-height: 2.4;
@@ -65,7 +79,7 @@ body{
 .quiz-info{
     display: flex;
     justify-content: space-between;
-    color: #666;
+    color: #774444;
     margin-bottom: 10px; 
 }
 
