@@ -1,5 +1,3 @@
-//const { children } = require("react");
-
 // elementos DOM
 const startScreen = document.getElementById("start-screen");
 const quizScreen = document.getElementById("quiz-screen");
@@ -19,50 +17,104 @@ const progressBar = document.getElementById("progress");
 // Quiz questions
 const quizQuestions = [
   {
-    question: "¿Cual es la capital de Francia?",
+    question: "¿A cuánto equivale el valor de PI?",
     answers: [
-      { text: "Londres", correct: false },
-      { text: "Berlin", correct: false },
-      { text: "Paris", correct: true },
-      { text: "Madrid", correct: false },
+      { text: "3", correct: false },
+      { text: "3.14", correct: true },
+      { text: "2.14", correct: false },
+      { text: "4.15", correct: false },
     ],
   },
   {
-    question: "¿Cual planeta es conocido como el planeta rojo?",
+    question: "¿A cuanto equivale aproximadamente la velocidad de la luz?",
     answers: [
-      { text: "Venus", correct: false },
-      { text: "Marte", correct: true },
-      { text: "Jupiter", correct: false },
-      { text: "Saturno", correct: false },
+      { text: "400.000 m/s", correct: false },
+      { text: "500.000 m/s", correct: true },
+      { text: "150.000 km/h", correct: false },
+      { text: "300.000 m/s", correct: true },
     ],
   },
   {
-    question: "¿ cual es el oceano más largo del planeta?",
+    question: "¿Cuantos continentes existen?",
     answers: [
-      { text: "Ocenano Atlantico", correct: false },
-      { text: "Oceano Indico", correct: false },
-      { text: "Oceano Artico ", correct: false },
-      { text: "Oceano Pacifico", correct: true },
+      { text: "6", correct: false },
+      { text: "4", correct: false },
+      { text: "7 ", correct: false },
+      { text: "5", correct: true },
     ],
   },
   {
-    question: "¿Cual de estos No es un lenguaje de programación?",
+    question: "¿Cuál es el lugar más frío de la tierra?",
     answers: [
-      { text: "Java", correct: false },
-      { text: "Python", correct: false },
-      { text: "Banana", correct: true },
-      { text: "JavaScript", correct: false },
+      { text: "Siberia", correct: false },
+      { text: "La Antártida", correct: true },
+      { text: "Groenlandia", correct: false },
+      { text: "Alaska", correct: false },
     ],
   },
   {
-    question: "Cuál es el simbolo quimico para el oro?",
+    question: "¿Quién escribió 'Don Quijote de la Mancha'?",
     answers: [
-      { text: "Go", correct: false },
-      { text: "Gd", correct: false },
-      { text: "Au", correct: true },
-      { text: "Ag", correct: false },
+      { text: "Gabriel García Márquez", correct: false },
+      { text: "Federico García Lorca", correct: false },
+      { text: "Miguel de Cervantes", correct: true },
+      { text: "Jorge Luis Borges", correct: false },
     ],
   },
+  {
+    question: "¿En qué año llegó el hombre a la Luna?",
+    answers: [
+      { text: "1965", correct: false },
+      { text: "1969", correct: true },
+      { text: "1972", correct: false },
+      { text: "1959", correct: false },
+    ],
+  },
+  {
+    question: "¿Qué cantidad de huesos tiene el cuerpo humano adulto?",
+    answers: [
+      { text: "186", correct: false },
+      { text: "210", correct: false },
+      { text: "206", correct: true },
+      { text: "300", correct: false },
+    ],
+  },
+  {
+    question: "¿Cuál es el río más largo del mundo?",
+    answers: [
+      { text: "Nilo", correct: false },
+      { text: "Amazonas", correct: true },
+      { text: "Misisipi", correct: false },
+      { text: "Paraná", correct: false },
+    ],
+  },
+  {
+    question: "¿En qué provincia argentina se encuentra el Glaciar Perito Moreno?",
+    answers: [
+      { text: "Chubut", correct: false },
+      { text: "Neuquén", correct: false },
+      { text: "Santa Cruz", correct: true },
+      { text: "Río Negro", correct: false },
+    ],
+  },
+  {
+    question: "¿Cuál es el país más grande del mundo?",
+    answers: [
+      { text: "China", correct: false },
+      { text: "Canadá", correct: false },
+      { text: "Rusia", correct: true },
+      { text: "Estados Unidos", correct: false },
+    ],
+  },
+  {
+    question: "¿Qué elemento de la tabla periódica tiene el símbolo 'H'?",
+    answers: [
+      { text: "Helio", correct: false },
+      { text: "Hierro", correct: false },
+      { text: "Hidrógeno", correct: true },
+      { text: "Hormigón", correct: false },
+    ],
+  }
 ];
 
 // Quiz stats vars
@@ -101,8 +153,7 @@ function showQuestion(){
 
     const progressPercent = (currentQuestionIndex / quizQuestions.length) *100;
     progressBar.style.width = progressPercent + "%";
-    //progressBar.StylePropertyMap.width = progressPercent + "%";
-    
+       
     questionText.textContent = currentQuestion.question;
 
     
